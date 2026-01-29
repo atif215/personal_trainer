@@ -1,0 +1,33 @@
+#!/bin/sh
+. "$(dirname "$0")/_/husky.sh"
+
+echo "🎯 Running pre-commit checks..."
+
+# Check if we're in backend or frontend directory
+if git diff --cached --name-only | grep -q "^backend/"; then
+  echo "📦 Backend changes detected..."
+  cd backend
+  
+  # Run ESLint on changed files
+  npm run lint:fix 2>/dev/null || true
+  
+  # Re-stage any fixed files
+  git add .
+  
+  cd ..
+fi
+
+if git diff --cached --name-only | grep -q "^frontend/"; then
+  echo "⚛️  Frontend changes detected..."
+  cd frontend/web
+  
+  # Run ESLint on changed files
+  npm run lint:fix 2>/dev/null || true
+  
+  # Re-stage any fixed files
+  git add .
+  
+  cd ../..
+fi
+
+echo "✅ Pre-commit checks completed!"

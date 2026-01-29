@@ -1,0 +1,209 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - heading "💪 Personal Trainer Dashboard" [level=1] [ref=e4]
+    - generic [ref=e5]:
+      - generic [ref=e6]: A
+      - generic [ref=e7]:
+        - generic [ref=e8]: ALI Da PT
+        - text: Verified Trainer
+  - generic [ref=e9]: ✅ Backend Server Running on port 5000 | 📦 Database Connected (26 tables) | ✨ All Features Implemented
+  - generic [ref=e10]:
+    - generic [ref=e11]:
+      - heading "👥 Active Clients" [level=3] [ref=e12]
+      - generic [ref=e13]: "24"
+      - generic [ref=e14]: Up 12% from last month
+    - generic [ref=e17]:
+      - heading "💰 Revenue (GBP)" [level=3] [ref=e18]
+      - generic [ref=e19]: £4,250
+      - generic [ref=e20]: This month
+    - generic [ref=e23]:
+      - heading "📊 Programs Active" [level=3] [ref=e24]
+      - generic [ref=e25]: "8"
+      - generic [ref=e26]: 32 total enrollments
+    - generic [ref=e29]:
+      - heading "🎯 Completion Rate" [level=3] [ref=e30]
+      - generic [ref=e31]: 78%
+      - generic [ref=e32]: Client program completion
+    - generic [ref=e35]:
+      - heading "📅 This Month Sessions" [level=3] [ref=e36]
+      - generic [ref=e37]: "45"
+      - generic [ref=e38]: 92% attended
+    - generic [ref=e41]:
+      - heading "🏆 Achievements Earned" [level=3] [ref=e42]
+      - generic [ref=e43]: "156"
+      - generic [ref=e44]: By all clients
+  - generic [ref=e47]:
+    - heading "📈 Revenue by Month (Last 6 Months)" [level=3] [ref=e48]
+    - generic [ref=e49]:
+      - generic [ref=e50]: August
+      - generic [ref=e52]: £2,800
+    - generic [ref=e53]:
+      - generic [ref=e54]: September
+      - generic [ref=e56]: £3,100
+    - generic [ref=e57]:
+      - generic [ref=e58]: October
+      - generic [ref=e60]: £2,950
+    - generic [ref=e61]:
+      - generic [ref=e62]: November
+      - generic [ref=e64]: £3,250
+    - generic [ref=e65]:
+      - generic [ref=e66]: December
+      - generic [ref=e68]: £3,450
+    - generic [ref=e69]:
+      - generic [ref=e70]: January
+      - generic [ref=e72]: £4,250
+  - generic [ref=e73]:
+    - heading "📋 Active Programs & Clients" [level=3] [ref=e74]
+    - table [ref=e75]:
+      - rowgroup [ref=e76]:
+        - row "Program Clients Enrollment Status" [ref=e77]:
+          - columnheader "Program" [ref=e78]
+          - columnheader "Clients" [ref=e79]
+          - columnheader "Enrollment" [ref=e80]
+          - columnheader "Status" [ref=e81]
+      - rowgroup [ref=e82]:
+        - row "12-Week Fat Loss 8 32/40 Active" [ref=e83]:
+          - cell "12-Week Fat Loss" [ref=e84]
+          - cell "8" [ref=e85]
+          - cell "32/40" [ref=e86]
+          - cell "Active" [ref=e87]:
+            - generic [ref=e88]: Active
+        - row "Strength Building 6 24/30 Active" [ref=e89]:
+          - cell "Strength Building" [ref=e90]
+          - cell "6" [ref=e91]
+          - cell "24/30" [ref=e92]
+          - cell "Active" [ref=e93]:
+            - generic [ref=e94]: Active
+        - row "Yoga & Flexibility 5 15/20 Planning" [ref=e95]:
+          - cell "Yoga & Flexibility" [ref=e96]
+          - cell "5" [ref=e97]
+          - cell "15/20" [ref=e98]
+          - cell "Planning" [ref=e99]:
+            - generic [ref=e100]: Planning
+        - row "HIIT Express 3 12/15 Active" [ref=e101]:
+          - cell "HIIT Express" [ref=e102]
+          - cell "3" [ref=e103]
+          - cell "12/15" [ref=e104]
+          - cell "Active" [ref=e105]:
+            - generic [ref=e106]: Active
+        - row "Core Stability 2 8/10 Low Enrollment" [ref=e107]:
+          - cell "Core Stability" [ref=e108]
+          - cell "2" [ref=e109]
+          - cell "8/10" [ref=e110]
+          - cell "Low Enrollment" [ref=e111]:
+            - generic [ref=e112]: Low Enrollment
+  - generic [ref=e113]:
+    - heading "🎯 Implemented Features (Phases 1-7)" [level=3] [ref=e114]
+    - generic [ref=e115]:
+      - generic [ref=e116]:
+        - heading "🔐 Authentication" [level=4] [ref=e117]
+        - paragraph [ref=e118]: JWT-based login, registration, token refresh
+      - generic [ref=e119]:
+        - heading "👤 Client Profiles" [level=4] [ref=e120]
+        - paragraph [ref=e121]: Manage client info, preferences, goals
+      - generic [ref=e122]:
+        - heading "📚 Programs" [level=4] [ref=e123]
+        - paragraph [ref=e124]: Create, manage, track fitness programs
+      - generic [ref=e125]:
+        - heading "📅 Sessions" [level=4] [ref=e126]
+        - paragraph [ref=e127]: Schedule, track, attend training sessions
+      - generic [ref=e128]:
+        - heading "💳 Payments" [level=4] [ref=e129]
+        - paragraph [ref=e130]: Process payments, manage subscriptions
+      - generic [ref=e131]:
+        - heading "📦 Packages" [level=4] [ref=e132]
+        - paragraph [ref=e133]: Create training packages, pricing tiers
+      - generic [ref=e134]:
+        - heading "📊 Analytics" [level=4] [ref=e135]
+        - paragraph [ref=e136]: Track client progress, program effectiveness
+      - generic [ref=e137]:
+        - heading "🏆 Gamification" [level=4] [ref=e138]
+        - paragraph [ref=e139]: Achievements, badges, streaks, leaderboard
+      - generic [ref=e140]:
+        - heading "🎯 Habits" [level=4] [ref=e141]
+        - paragraph [ref=e142]: Create and track daily habits
+      - generic [ref=e143]:
+        - heading "🎁 Milestones" [level=4] [ref=e144]
+        - paragraph [ref=e145]: Set and reward fitness milestones
+      - generic [ref=e146]:
+        - heading "📧 Notifications" [level=4] [ref=e147]
+        - paragraph [ref=e148]: Email, push, and in-app notifications
+      - generic [ref=e149]:
+        - heading "📝 Content" [level=4] [ref=e150]
+        - paragraph [ref=e151]: Upload and manage training content
+      - generic [ref=e152]:
+        - heading "🔓 Unlock Rules" [level=4] [ref=e153]
+        - paragraph [ref=e154]: Conditional feature access gates
+      - generic [ref=e155]:
+        - heading "📋 Reports" [level=4] [ref=e156]
+        - paragraph [ref=e157]: Generate CSV/PDF/Excel reports
+      - generic [ref=e158]:
+        - heading "⚙️ Admin" [level=4] [ref=e159]
+        - paragraph [ref=e160]: User management and system settings
+  - generic [ref=e161]:
+    - heading "🔌 Available API Endpoints" [level=3] [ref=e162]
+    - table [ref=e163]:
+      - rowgroup [ref=e164]:
+        - row "Route Method Description Auth" [ref=e165]:
+          - columnheader "Route" [ref=e166]
+          - columnheader "Method" [ref=e167]
+          - columnheader "Description" [ref=e168]
+          - columnheader "Auth" [ref=e169]
+      - rowgroup [ref=e170]:
+        - row "/api/auth/register POST Register new user No" [ref=e171]:
+          - cell "/api/auth/register" [ref=e172]
+          - cell "POST" [ref=e173]
+          - cell "Register new user" [ref=e174]
+          - cell "No" [ref=e175]
+        - row "/api/auth/login POST User login No" [ref=e176]:
+          - cell "/api/auth/login" [ref=e177]
+          - cell "POST" [ref=e178]
+          - cell "User login" [ref=e179]
+          - cell "No" [ref=e180]
+        - row "/api/client/profile GET Get client profile Yes" [ref=e181]:
+          - cell "/api/client/profile" [ref=e182]
+          - cell "GET" [ref=e183]
+          - cell "Get client profile" [ref=e184]
+          - cell "Yes" [ref=e185]
+        - row "/api/programs GET, POST List and create programs Yes" [ref=e186]:
+          - cell "/api/programs" [ref=e187]
+          - cell "GET, POST" [ref=e188]
+          - cell "List and create programs" [ref=e189]
+          - cell "Yes" [ref=e190]
+        - row "/api/sessions GET, POST Manage sessions Yes" [ref=e191]:
+          - cell "/api/sessions" [ref=e192]
+          - cell "GET, POST" [ref=e193]
+          - cell "Manage sessions" [ref=e194]
+          - cell "Yes" [ref=e195]
+        - row "/api/analytics/progress GET Client progress metrics Yes" [ref=e196]:
+          - cell "/api/analytics/progress" [ref=e197]
+          - cell "GET" [ref=e198]
+          - cell "Client progress metrics" [ref=e199]
+          - cell "Yes" [ref=e200]
+        - row "/api/trainer/revenue GET Revenue analytics Yes" [ref=e201]:
+          - cell "/api/trainer/revenue" [ref=e202]
+          - cell "GET" [ref=e203]
+          - cell "Revenue analytics" [ref=e204]
+          - cell "Yes" [ref=e205]
+        - row "/api/gamification/stats GET Achievements & streaks Yes" [ref=e206]:
+          - cell "/api/gamification/stats" [ref=e207]
+          - cell "GET" [ref=e208]
+          - cell "Achievements & streaks" [ref=e209]
+          - cell "Yes" [ref=e210]
+  - generic [ref=e211]:
+    - heading "🚀 Quick Test API" [level=3] [ref=e212]
+    - paragraph [ref=e213]: "Try these requests using curl, Postman, or Thunder Client:"
+    - generic [ref=e214]:
+      - generic [ref=e215]:
+        - strong [ref=e216]: "Health Check:"
+        - text: curl http://localhost:5000/health
+      - generic [ref=e217]:
+        - strong [ref=e218]: "Register:"
+        - text: "curl -X POST http://localhost:5000/api/auth/register -H \"Content-Type: application/json\" -d '{\"email\":\"test@example.com\",\"password\":\"password123\",\"role\":\"client\"}'"
+  - contentinfo [ref=e219]:
+    - paragraph [ref=e220]: ✅ Personal Trainer Application - Fully Functional
+    - paragraph [ref=e221]: "Backend: http://localhost:5000 | Database: 26 Tables | Code: 6,340+ Lines | Features: 30+"
+```

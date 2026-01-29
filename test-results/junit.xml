@@ -1,0 +1,3092 @@
+<testsuites id="" name="" tests="70" failures="70" skipped="0" errors="0" time="230.72063599999998">
+<testsuite name="complete-flow.spec.js" timestamp="2026-01-29T13:54:54.242Z" hostname="chromium" tests="14" failures="14" skipped="0" time="436.034" errors="0">
+<testcase name="Complete Trainer-Client E2E Flow › 1. Trainer Signup and Profile Setup" classname="complete-flow.spec.js" time="31.244">
+<failure message="complete-flow.spec.js:38:7 1. Trainer Signup and Profile Setup" type="FAILURE">
+<![CDATA[  [chromium] › complete-flow.spec.js:38:7 › Complete Trainer-Client E2E Flow › 1. Trainer Signup and Profile Setup 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/signup"]')
+
+
+       at pages.js:20
+
+      18 |
+      19 |   async navigateToSignup() {
+    > 20 |     await this.page.click('a[href="/signup"]');
+         |                     ^
+      21 |   }
+      22 |
+      23 |   async signup(email, password, userType = 'trainer') {
+        at AuthPage.navigateToSignup (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:20:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:41:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-chromium\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 2. Trainer Creates and Publishes Program" classname="complete-flow.spec.js" time="31.253">
+<failure message="complete-flow.spec.js:65:7 2. Trainer Creates and Publishes Program" type="FAILURE">
+<![CDATA[  [chromium] › complete-flow.spec.js:65:7 › Complete Trainer-Client E2E Flow › 2. Trainer Creates and Publishes Program 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:68:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-chromium\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 3. Client Signup and Selects Trainer" classname="complete-flow.spec.js" time="31.232">
+<failure message="complete-flow.spec.js:111:7 3. Client Signup and Selects Trainer" type="FAILURE">
+<![CDATA[  [chromium] › complete-flow.spec.js:111:7 › Complete Trainer-Client E2E Flow › 3. Client Signup and Selects Trainer 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/signup"]')
+
+
+       at pages.js:20
+
+      18 |
+      19 |   async navigateToSignup() {
+    > 20 |     await this.page.click('a[href="/signup"]');
+         |                     ^
+      21 |   }
+      22 |
+      23 |   async signup(email, password, userType = 'trainer') {
+        at AuthPage.navigateToSignup (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:20:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:114:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-chromium\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 4. Client Books a Session" classname="complete-flow.spec.js" time="31.268">
+<failure message="complete-flow.spec.js:139:7 4. Client Books a Session" type="FAILURE">
+<![CDATA[  [chromium] › complete-flow.spec.js:139:7 › Complete Trainer-Client E2E Flow › 4. Client Books a Session 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:142:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-chromium\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 5. Trainer Confirms Session" classname="complete-flow.spec.js" time="31.276">
+<failure message="complete-flow.spec.js:162:7 5. Trainer Confirms Session" type="FAILURE">
+<![CDATA[  [chromium] › complete-flow.spec.js:162:7 › Complete Trainer-Client E2E Flow › 5. Trainer Confirms Session 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:165:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-chromium\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 6. Live Session Tracking" classname="complete-flow.spec.js" time="31.252">
+<failure message="complete-flow.spec.js:177:7 6. Live Session Tracking" type="FAILURE">
+<![CDATA[  [chromium] › complete-flow.spec.js:177:7 › Complete Trainer-Client E2E Flow › 6. Live Session Tracking 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:180:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-chromium\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 7. Client Views Analytics and Progress" classname="complete-flow.spec.js" time="31.265">
+<failure message="complete-flow.spec.js:218:7 7. Client Views Analytics and Progress" type="FAILURE">
+<![CDATA[  [chromium] › complete-flow.spec.js:218:7 › Complete Trainer-Client E2E Flow › 7. Client Views Analytics and Progress 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:221:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-chromium\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 8. Client Receives Session Feedback Notification" classname="complete-flow.spec.js" time="31.244">
+<failure message="complete-flow.spec.js:237:7 8. Client Receives Session Feedback Notification" type="FAILURE">
+<![CDATA[  [chromium] › complete-flow.spec.js:237:7 › Complete Trainer-Client E2E Flow › 8. Client Receives Session Feedback Notification 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:240:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-chromium\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 9. Client Upgrades to Premium (Payment Flow)" classname="complete-flow.spec.js" time="31.216">
+<failure message="complete-flow.spec.js:250:7 9. Client Upgrades to Premium (Payment Flow)" type="FAILURE">
+<![CDATA[  [chromium] › complete-flow.spec.js:250:7 › Complete Trainer-Client E2E Flow › 9. Client Upgrades to Premium (Payment Flow) 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:253:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--chromium\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--chromium\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 10. Trainer Generates Performance Report" classname="complete-flow.spec.js" time="31.253">
+<failure message="complete-flow.spec.js:276:7 10. Trainer Generates Performance Report" type="FAILURE">
+<![CDATA[  [chromium] › complete-flow.spec.js:276:7 › Complete Trainer-Client E2E Flow › 10. Trainer Generates Performance Report 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:279:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-chromium\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 11. User Setup 2FA for Security" classname="complete-flow.spec.js" time="30.879">
+<failure message="complete-flow.spec.js:293:7 11. User Setup 2FA for Security" type="FAILURE">
+<![CDATA[  [chromium] › complete-flow.spec.js:293:7 › Complete Trainer-Client E2E Flow › 11. User Setup 2FA for Security 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:296:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-chromium\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 12. Complete End-to-End: From Signup to Report" classname="complete-flow.spec.js" time="30.878">
+<failure message="complete-flow.spec.js:308:7 12. Complete End-to-End: From Signup to Report" type="FAILURE">
+<![CDATA[  [chromium] › complete-flow.spec.js:308:7 › Complete Trainer-Client E2E Flow › 12. Complete End-to-End: From Signup to Report 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/signup"]')
+
+
+       at pages.js:20
+
+      18 |
+      19 |   async navigateToSignup() {
+    > 20 |     await this.page.click('a[href="/signup"]');
+         |                     ^
+      21 |   }
+      22 |
+      23 |   async signup(email, password, userType = 'trainer') {
+        at AuthPage.navigateToSignup (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:20:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:313:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-chromium\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Error Scenarios › Login with invalid credentials shows error" classname="complete-flow.spec.js" time="30.888">
+<failure message="complete-flow.spec.js:360:7 Login with invalid credentials shows error" type="FAILURE">
+<![CDATA[  [chromium] › complete-flow.spec.js:360:7 › Error Scenarios › Login with invalid credentials shows error 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/login"]')
+
+
+       at pages.js:16
+
+      14 |
+      15 |   async navigateToLogin() {
+    > 16 |     await this.page.click('a[href="/login"]');
+         |                     ^
+      17 |   }
+      18 |
+      19 |   async navigateToSignup() {
+        at AuthPage.navigateToLogin (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:16:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:362:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-chromium\video.webm]]
+
+[[ATTACHMENT|complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Error Scenarios › Signup with existing email shows error" classname="complete-flow.spec.js" time="30.886">
+<failure message="complete-flow.spec.js:370:7 Signup with existing email shows error" type="FAILURE">
+<![CDATA[  [chromium] › complete-flow.spec.js:370:7 › Error Scenarios › Signup with existing email shows error 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/signup"]')
+
+
+       at pages.js:20
+
+      18 |
+      19 |   async navigateToSignup() {
+    > 20 |     await this.page.click('a[href="/signup"]');
+         |                     ^
+      21 |   }
+      22 |
+      23 |   async signup(email, password, userType = 'trainer') {
+        at AuthPage.navigateToSignup (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:20:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:372:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Error-Scenar-6a043--existing-email-shows-error-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Error-Scenar-6a043--existing-email-shows-error-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Error-Scenar-6a043--existing-email-shows-error-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Error-Scenar-6a043--existing-email-shows-error-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Error-Scenar-6a043--existing-email-shows-error-chromium\video.webm]]
+
+[[ATTACHMENT|complete-flow-Error-Scenar-6a043--existing-email-shows-error-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="complete-flow.spec.js" timestamp="2026-01-29T13:54:54.242Z" hostname="firefox" tests="14" failures="14" skipped="0" time="421.771" errors="0">
+<testcase name="Complete Trainer-Client E2E Flow › 1. Trainer Signup and Profile Setup" classname="complete-flow.spec.js" time="30.124">
+<failure message="complete-flow.spec.js:38:7 1. Trainer Signup and Profile Setup" type="FAILURE">
+<![CDATA[  [firefox] › complete-flow.spec.js:38:7 › Complete Trainer-Client E2E Flow › 1. Trainer Signup and Profile Setup 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/signup"]')
+
+
+       at pages.js:20
+
+      18 |
+      19 |   async navigateToSignup() {
+    > 20 |     await this.page.click('a[href="/signup"]');
+         |                     ^
+      21 |   }
+      22 |
+      23 |   async signup(email, password, userType = 'trainer') {
+        at AuthPage.navigateToSignup (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:20:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:41:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-firefox\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-firefox\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-firefox\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 2. Trainer Creates and Publishes Program" classname="complete-flow.spec.js" time="30.3">
+<failure message="complete-flow.spec.js:65:7 2. Trainer Creates and Publishes Program" type="FAILURE">
+<![CDATA[  [firefox] › complete-flow.spec.js:65:7 › Complete Trainer-Client E2E Flow › 2. Trainer Creates and Publishes Program 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:68:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-firefox\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-firefox\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-firefox\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 3. Client Signup and Selects Trainer" classname="complete-flow.spec.js" time="30.114">
+<failure message="complete-flow.spec.js:111:7 3. Client Signup and Selects Trainer" type="FAILURE">
+<![CDATA[  [firefox] › complete-flow.spec.js:111:7 › Complete Trainer-Client E2E Flow › 3. Client Signup and Selects Trainer 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/signup"]')
+
+
+       at pages.js:20
+
+      18 |
+      19 |   async navigateToSignup() {
+    > 20 |     await this.page.click('a[href="/signup"]');
+         |                     ^
+      21 |   }
+      22 |
+      23 |   async signup(email, password, userType = 'trainer') {
+        at AuthPage.navigateToSignup (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:20:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:114:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-firefox\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-firefox\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-firefox\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 4. Client Books a Session" classname="complete-flow.spec.js" time="30.127">
+<failure message="complete-flow.spec.js:139:7 4. Client Books a Session" type="FAILURE">
+<![CDATA[  [firefox] › complete-flow.spec.js:139:7 › Complete Trainer-Client E2E Flow › 4. Client Books a Session 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:142:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-firefox\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-firefox\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-firefox\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 5. Trainer Confirms Session" classname="complete-flow.spec.js" time="30.125">
+<failure message="complete-flow.spec.js:162:7 5. Trainer Confirms Session" type="FAILURE">
+<![CDATA[  [firefox] › complete-flow.spec.js:162:7 › Complete Trainer-Client E2E Flow › 5. Trainer Confirms Session 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:165:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-firefox\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-firefox\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-firefox\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 6. Live Session Tracking" classname="complete-flow.spec.js" time="30.106">
+<failure message="complete-flow.spec.js:177:7 6. Live Session Tracking" type="FAILURE">
+<![CDATA[  [firefox] › complete-flow.spec.js:177:7 › Complete Trainer-Client E2E Flow › 6. Live Session Tracking 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:180:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-firefox\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-firefox\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-firefox\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 7. Client Views Analytics and Progress" classname="complete-flow.spec.js" time="30.098">
+<failure message="complete-flow.spec.js:218:7 7. Client Views Analytics and Progress" type="FAILURE">
+<![CDATA[  [firefox] › complete-flow.spec.js:218:7 › Complete Trainer-Client E2E Flow › 7. Client Views Analytics and Progress 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:221:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-firefox\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-firefox\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-firefox\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 8. Client Receives Session Feedback Notification" classname="complete-flow.spec.js" time="30.112">
+<failure message="complete-flow.spec.js:237:7 8. Client Receives Session Feedback Notification" type="FAILURE">
+<![CDATA[  [firefox] › complete-flow.spec.js:237:7 › Complete Trainer-Client E2E Flow › 8. Client Receives Session Feedback Notification 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:240:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-firefox\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-firefox\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-firefox\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 9. Client Upgrades to Premium (Payment Flow)" classname="complete-flow.spec.js" time="30.108">
+<failure message="complete-flow.spec.js:250:7 9. Client Upgrades to Premium (Payment Flow)" type="FAILURE">
+<![CDATA[  [firefox] › complete-flow.spec.js:250:7 › Complete Trainer-Client E2E Flow › 9. Client Upgrades to Premium (Payment Flow) 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:253:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--firefox\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--firefox\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--firefox\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--firefox\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 10. Trainer Generates Performance Report" classname="complete-flow.spec.js" time="30.095">
+<failure message="complete-flow.spec.js:276:7 10. Trainer Generates Performance Report" type="FAILURE">
+<![CDATA[  [firefox] › complete-flow.spec.js:276:7 › Complete Trainer-Client E2E Flow › 10. Trainer Generates Performance Report 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:279:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-firefox\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-firefox\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-firefox\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 11. User Setup 2FA for Security" classname="complete-flow.spec.js" time="30.133">
+<failure message="complete-flow.spec.js:293:7 11. User Setup 2FA for Security" type="FAILURE">
+<![CDATA[  [firefox] › complete-flow.spec.js:293:7 › Complete Trainer-Client E2E Flow › 11. User Setup 2FA for Security 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:296:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-firefox\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-firefox\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-firefox\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 12. Complete End-to-End: From Signup to Report" classname="complete-flow.spec.js" time="30.099">
+<failure message="complete-flow.spec.js:308:7 12. Complete End-to-End: From Signup to Report" type="FAILURE">
+<![CDATA[  [firefox] › complete-flow.spec.js:308:7 › Complete Trainer-Client E2E Flow › 12. Complete End-to-End: From Signup to Report 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/signup"]')
+
+
+       at pages.js:20
+
+      18 |
+      19 |   async navigateToSignup() {
+    > 20 |     await this.page.click('a[href="/signup"]');
+         |                     ^
+      21 |   }
+      22 |
+      23 |   async signup(email, password, userType = 'trainer') {
+        at AuthPage.navigateToSignup (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:20:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:313:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-firefox\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-firefox\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-firefox\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Error Scenarios › Login with invalid credentials shows error" classname="complete-flow.spec.js" time="30.113">
+<failure message="complete-flow.spec.js:360:7 Login with invalid credentials shows error" type="FAILURE">
+<![CDATA[  [firefox] › complete-flow.spec.js:360:7 › Error Scenarios › Login with invalid credentials shows error 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/login"]')
+
+
+       at pages.js:16
+
+      14 |
+      15 |   async navigateToLogin() {
+    > 16 |     await this.page.click('a[href="/login"]');
+         |                     ^
+      17 |   }
+      18 |
+      19 |   async navigateToSignup() {
+        at AuthPage.navigateToLogin (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:16:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:362:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-firefox\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-firefox\video.webm]]
+
+[[ATTACHMENT|complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-firefox\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Error Scenarios › Signup with existing email shows error" classname="complete-flow.spec.js" time="30.117">
+<failure message="complete-flow.spec.js:370:7 Signup with existing email shows error" type="FAILURE">
+<![CDATA[  [firefox] › complete-flow.spec.js:370:7 › Error Scenarios › Signup with existing email shows error 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/signup"]')
+
+
+       at pages.js:20
+
+      18 |
+      19 |   async navigateToSignup() {
+    > 20 |     await this.page.click('a[href="/signup"]');
+         |                     ^
+      21 |   }
+      22 |
+      23 |   async signup(email, password, userType = 'trainer') {
+        at AuthPage.navigateToSignup (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:20:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:372:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Error-Scenar-6a043--existing-email-shows-error-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Error-Scenar-6a043--existing-email-shows-error-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Error-Scenar-6a043--existing-email-shows-error-firefox\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Error-Scenar-6a043--existing-email-shows-error-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Error-Scenar-6a043--existing-email-shows-error-firefox\video.webm]]
+
+[[ATTACHMENT|complete-flow-Error-Scenar-6a043--existing-email-shows-error-firefox\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="complete-flow.spec.js" timestamp="2026-01-29T13:54:54.242Z" hostname="webkit" tests="14" failures="14" skipped="0" time="434.079" errors="0">
+<testcase name="Complete Trainer-Client E2E Flow › 1. Trainer Signup and Profile Setup" classname="complete-flow.spec.js" time="31.026">
+<failure message="complete-flow.spec.js:38:7 1. Trainer Signup and Profile Setup" type="FAILURE">
+<![CDATA[  [webkit] › complete-flow.spec.js:38:7 › Complete Trainer-Client E2E Flow › 1. Trainer Signup and Profile Setup 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/signup"]')
+
+
+       at pages.js:20
+
+      18 |
+      19 |   async navigateToSignup() {
+    > 20 |     await this.page.click('a[href="/signup"]');
+         |                     ^
+      21 |   }
+      22 |
+      23 |   async signup(email, password, userType = 'trainer') {
+        at AuthPage.navigateToSignup (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:20:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:41:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-webkit\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-webkit\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-webkit\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-webkit\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-webkit\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 2. Trainer Creates and Publishes Program" classname="complete-flow.spec.js" time="31.008">
+<failure message="complete-flow.spec.js:65:7 2. Trainer Creates and Publishes Program" type="FAILURE">
+<![CDATA[  [webkit] › complete-flow.spec.js:65:7 › Complete Trainer-Client E2E Flow › 2. Trainer Creates and Publishes Program 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:68:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-webkit\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-webkit\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-webkit\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-webkit\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-webkit\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 3. Client Signup and Selects Trainer" classname="complete-flow.spec.js" time="30.878">
+<failure message="complete-flow.spec.js:111:7 3. Client Signup and Selects Trainer" type="FAILURE">
+<![CDATA[  [webkit] › complete-flow.spec.js:111:7 › Complete Trainer-Client E2E Flow › 3. Client Signup and Selects Trainer 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/signup"]')
+
+
+       at pages.js:20
+
+      18 |
+      19 |   async navigateToSignup() {
+    > 20 |     await this.page.click('a[href="/signup"]');
+         |                     ^
+      21 |   }
+      22 |
+      23 |   async signup(email, password, userType = 'trainer') {
+        at AuthPage.navigateToSignup (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:20:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:114:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-webkit\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-webkit\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-webkit\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-webkit\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-webkit\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 4. Client Books a Session" classname="complete-flow.spec.js" time="30.895">
+<failure message="complete-flow.spec.js:139:7 4. Client Books a Session" type="FAILURE">
+<![CDATA[  [webkit] › complete-flow.spec.js:139:7 › Complete Trainer-Client E2E Flow › 4. Client Books a Session 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:142:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-webkit\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-webkit\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-webkit\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-webkit\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-webkit\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 5. Trainer Confirms Session" classname="complete-flow.spec.js" time="30.911">
+<failure message="complete-flow.spec.js:162:7 5. Trainer Confirms Session" type="FAILURE">
+<![CDATA[  [webkit] › complete-flow.spec.js:162:7 › Complete Trainer-Client E2E Flow › 5. Trainer Confirms Session 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:165:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-webkit\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-webkit\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-webkit\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-webkit\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-webkit\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 6. Live Session Tracking" classname="complete-flow.spec.js" time="30.928">
+<failure message="complete-flow.spec.js:177:7 6. Live Session Tracking" type="FAILURE">
+<![CDATA[  [webkit] › complete-flow.spec.js:177:7 › Complete Trainer-Client E2E Flow › 6. Live Session Tracking 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:180:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-webkit\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-webkit\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-webkit\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-webkit\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-webkit\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 7. Client Views Analytics and Progress" classname="complete-flow.spec.js" time="31.139">
+<failure message="complete-flow.spec.js:218:7 7. Client Views Analytics and Progress" type="FAILURE">
+<![CDATA[  [webkit] › complete-flow.spec.js:218:7 › Complete Trainer-Client E2E Flow › 7. Client Views Analytics and Progress 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:221:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-webkit\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-webkit\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-webkit\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-webkit\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-webkit\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 8. Client Receives Session Feedback Notification" classname="complete-flow.spec.js" time="31.119">
+<failure message="complete-flow.spec.js:237:7 8. Client Receives Session Feedback Notification" type="FAILURE">
+<![CDATA[  [webkit] › complete-flow.spec.js:237:7 › Complete Trainer-Client E2E Flow › 8. Client Receives Session Feedback Notification 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:240:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-webkit\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-webkit\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-webkit\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-webkit\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-webkit\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 9. Client Upgrades to Premium (Payment Flow)" classname="complete-flow.spec.js" time="31.139">
+<failure message="complete-flow.spec.js:250:7 9. Client Upgrades to Premium (Payment Flow)" type="FAILURE">
+<![CDATA[  [webkit] › complete-flow.spec.js:250:7 › Complete Trainer-Client E2E Flow › 9. Client Upgrades to Premium (Payment Flow) 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:253:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--webkit\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--webkit\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--webkit\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--webkit\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--webkit\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 10. Trainer Generates Performance Report" classname="complete-flow.spec.js" time="31.16">
+<failure message="complete-flow.spec.js:276:7 10. Trainer Generates Performance Report" type="FAILURE">
+<![CDATA[  [webkit] › complete-flow.spec.js:276:7 › Complete Trainer-Client E2E Flow › 10. Trainer Generates Performance Report 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:279:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-webkit\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-webkit\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-webkit\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-webkit\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-webkit\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 11. User Setup 2FA for Security" classname="complete-flow.spec.js" time="31.138">
+<failure message="complete-flow.spec.js:293:7 11. User Setup 2FA for Security" type="FAILURE">
+<![CDATA[  [webkit] › complete-flow.spec.js:293:7 › Complete Trainer-Client E2E Flow › 11. User Setup 2FA for Security 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:296:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-webkit\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-webkit\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-webkit\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-webkit\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-webkit\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 12. Complete End-to-End: From Signup to Report" classname="complete-flow.spec.js" time="31.094">
+<failure message="complete-flow.spec.js:308:7 12. Complete End-to-End: From Signup to Report" type="FAILURE">
+<![CDATA[  [webkit] › complete-flow.spec.js:308:7 › Complete Trainer-Client E2E Flow › 12. Complete End-to-End: From Signup to Report 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/signup"]')
+
+
+       at pages.js:20
+
+      18 |
+      19 |   async navigateToSignup() {
+    > 20 |     await this.page.click('a[href="/signup"]');
+         |                     ^
+      21 |   }
+      22 |
+      23 |   async signup(email, password, userType = 'trainer') {
+        at AuthPage.navigateToSignup (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:20:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:313:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-webkit\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-webkit\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-webkit\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-webkit\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-webkit\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Error Scenarios › Login with invalid credentials shows error" classname="complete-flow.spec.js" time="30.802">
+<failure message="complete-flow.spec.js:360:7 Login with invalid credentials shows error" type="FAILURE">
+<![CDATA[  [webkit] › complete-flow.spec.js:360:7 › Error Scenarios › Login with invalid credentials shows error 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/login"]')
+
+
+       at pages.js:16
+
+      14 |
+      15 |   async navigateToLogin() {
+    > 16 |     await this.page.click('a[href="/login"]');
+         |                     ^
+      17 |   }
+      18 |
+      19 |   async navigateToSignup() {
+        at AuthPage.navigateToLogin (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:16:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:362:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-webkit\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-webkit\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-webkit\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-webkit\video.webm]]
+
+[[ATTACHMENT|complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-webkit\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Error Scenarios › Signup with existing email shows error" classname="complete-flow.spec.js" time="30.842">
+<failure message="complete-flow.spec.js:370:7 Signup with existing email shows error" type="FAILURE">
+<![CDATA[  [webkit] › complete-flow.spec.js:370:7 › Error Scenarios › Signup with existing email shows error 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/signup"]')
+
+
+       at pages.js:20
+
+      18 |
+      19 |   async navigateToSignup() {
+    > 20 |     await this.page.click('a[href="/signup"]');
+         |                     ^
+      21 |   }
+      22 |
+      23 |   async signup(email, password, userType = 'trainer') {
+        at AuthPage.navigateToSignup (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:20:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:372:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Error-Scenar-6a043--existing-email-shows-error-webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Error-Scenar-6a043--existing-email-shows-error-webkit\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Error-Scenar-6a043--existing-email-shows-error-webkit\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Error-Scenar-6a043--existing-email-shows-error-webkit\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Error-Scenar-6a043--existing-email-shows-error-webkit\video.webm]]
+
+[[ATTACHMENT|complete-flow-Error-Scenar-6a043--existing-email-shows-error-webkit\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="complete-flow.spec.js" timestamp="2026-01-29T13:54:54.242Z" hostname="Mobile Chrome" tests="14" failures="14" skipped="0" time="431.542" errors="0">
+<testcase name="Complete Trainer-Client E2E Flow › 1. Trainer Signup and Profile Setup" classname="complete-flow.spec.js" time="30.748">
+<failure message="complete-flow.spec.js:38:7 1. Trainer Signup and Profile Setup" type="FAILURE">
+<![CDATA[  [Mobile Chrome] › complete-flow.spec.js:38:7 › Complete Trainer-Client E2E Flow › 1. Trainer Signup and Profile Setup 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/signup"]')
+
+
+       at pages.js:20
+
+      18 |
+      19 |   async navigateToSignup() {
+    > 20 |     await this.page.click('a[href="/signup"]');
+         |                     ^
+      21 |   }
+      22 |
+      23 |   async signup(email, password, userType = 'trainer') {
+        at AuthPage.navigateToSignup (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:20:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:41:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-Mobile-Chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-Mobile-Chrome\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-Mobile-Chrome\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-Mobile-Chrome\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-Mobile-Chrome\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-Mobile-Chrome\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 2. Trainer Creates and Publishes Program" classname="complete-flow.spec.js" time="30.778">
+<failure message="complete-flow.spec.js:65:7 2. Trainer Creates and Publishes Program" type="FAILURE">
+<![CDATA[  [Mobile Chrome] › complete-flow.spec.js:65:7 › Complete Trainer-Client E2E Flow › 2. Trainer Creates and Publishes Program 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:68:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-Mobile-Chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-Mobile-Chrome\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-Mobile-Chrome\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-Mobile-Chrome\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-Mobile-Chrome\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-Mobile-Chrome\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 3. Client Signup and Selects Trainer" classname="complete-flow.spec.js" time="30.79">
+<failure message="complete-flow.spec.js:111:7 3. Client Signup and Selects Trainer" type="FAILURE">
+<![CDATA[  [Mobile Chrome] › complete-flow.spec.js:111:7 › Complete Trainer-Client E2E Flow › 3. Client Signup and Selects Trainer 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/signup"]')
+
+
+       at pages.js:20
+
+      18 |
+      19 |   async navigateToSignup() {
+    > 20 |     await this.page.click('a[href="/signup"]');
+         |                     ^
+      21 |   }
+      22 |
+      23 |   async signup(email, password, userType = 'trainer') {
+        at AuthPage.navigateToSignup (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:20:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:114:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-Mobile-Chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-Mobile-Chrome\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-Mobile-Chrome\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-Mobile-Chrome\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-Mobile-Chrome\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-Mobile-Chrome\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 4. Client Books a Session" classname="complete-flow.spec.js" time="30.779">
+<failure message="complete-flow.spec.js:139:7 4. Client Books a Session" type="FAILURE">
+<![CDATA[  [Mobile Chrome] › complete-flow.spec.js:139:7 › Complete Trainer-Client E2E Flow › 4. Client Books a Session 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:142:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-Mobile-Chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-Mobile-Chrome\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-Mobile-Chrome\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-Mobile-Chrome\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-Mobile-Chrome\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-Mobile-Chrome\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 5. Trainer Confirms Session" classname="complete-flow.spec.js" time="30.931">
+<failure message="complete-flow.spec.js:162:7 5. Trainer Confirms Session" type="FAILURE">
+<![CDATA[  [Mobile Chrome] › complete-flow.spec.js:162:7 › Complete Trainer-Client E2E Flow › 5. Trainer Confirms Session 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:165:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-Mobile-Chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-Mobile-Chrome\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-Mobile-Chrome\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-Mobile-Chrome\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-Mobile-Chrome\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-Mobile-Chrome\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 6. Live Session Tracking" classname="complete-flow.spec.js" time="30.938">
+<failure message="complete-flow.spec.js:177:7 6. Live Session Tracking" type="FAILURE">
+<![CDATA[  [Mobile Chrome] › complete-flow.spec.js:177:7 › Complete Trainer-Client E2E Flow › 6. Live Session Tracking 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:180:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-Mobile-Chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-Mobile-Chrome\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-Mobile-Chrome\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-Mobile-Chrome\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-Mobile-Chrome\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-Mobile-Chrome\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 7. Client Views Analytics and Progress" classname="complete-flow.spec.js" time="30.919">
+<failure message="complete-flow.spec.js:218:7 7. Client Views Analytics and Progress" type="FAILURE">
+<![CDATA[  [Mobile Chrome] › complete-flow.spec.js:218:7 › Complete Trainer-Client E2E Flow › 7. Client Views Analytics and Progress 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:221:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-Mobile-Chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-Mobile-Chrome\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-Mobile-Chrome\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-Mobile-Chrome\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-Mobile-Chrome\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-Mobile-Chrome\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 8. Client Receives Session Feedback Notification" classname="complete-flow.spec.js" time="30.902">
+<failure message="complete-flow.spec.js:237:7 8. Client Receives Session Feedback Notification" type="FAILURE">
+<![CDATA[  [Mobile Chrome] › complete-flow.spec.js:237:7 › Complete Trainer-Client E2E Flow › 8. Client Receives Session Feedback Notification 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:240:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-Mobile-Chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-Mobile-Chrome\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-Mobile-Chrome\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-Mobile-Chrome\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-Mobile-Chrome\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-Mobile-Chrome\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 9. Client Upgrades to Premium (Payment Flow)" classname="complete-flow.spec.js" time="30.74">
+<failure message="complete-flow.spec.js:250:7 9. Client Upgrades to Premium (Payment Flow)" type="FAILURE">
+<![CDATA[  [Mobile Chrome] › complete-flow.spec.js:250:7 › Complete Trainer-Client E2E Flow › 9. Client Upgrades to Premium (Payment Flow) 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:253:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--Mobile-Chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--Mobile-Chrome\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--Mobile-Chrome\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--Mobile-Chrome\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--Mobile-Chrome\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--Mobile-Chrome\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 10. Trainer Generates Performance Report" classname="complete-flow.spec.js" time="30.695">
+<failure message="complete-flow.spec.js:276:7 10. Trainer Generates Performance Report" type="FAILURE">
+<![CDATA[  [Mobile Chrome] › complete-flow.spec.js:276:7 › Complete Trainer-Client E2E Flow › 10. Trainer Generates Performance Report 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:279:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-Mobile-Chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-Mobile-Chrome\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-Mobile-Chrome\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-Mobile-Chrome\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-Mobile-Chrome\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-Mobile-Chrome\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 11. User Setup 2FA for Security" classname="complete-flow.spec.js" time="30.813">
+<failure message="complete-flow.spec.js:293:7 11. User Setup 2FA for Security" type="FAILURE">
+<![CDATA[  [Mobile Chrome] › complete-flow.spec.js:293:7 › Complete Trainer-Client E2E Flow › 11. User Setup 2FA for Security 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:296:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-Mobile-Chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-Mobile-Chrome\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-Mobile-Chrome\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-Mobile-Chrome\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-Mobile-Chrome\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-Mobile-Chrome\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 12. Complete End-to-End: From Signup to Report" classname="complete-flow.spec.js" time="30.809">
+<failure message="complete-flow.spec.js:308:7 12. Complete End-to-End: From Signup to Report" type="FAILURE">
+<![CDATA[  [Mobile Chrome] › complete-flow.spec.js:308:7 › Complete Trainer-Client E2E Flow › 12. Complete End-to-End: From Signup to Report 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/signup"]')
+
+
+       at pages.js:20
+
+      18 |
+      19 |   async navigateToSignup() {
+    > 20 |     await this.page.click('a[href="/signup"]');
+         |                     ^
+      21 |   }
+      22 |
+      23 |   async signup(email, password, userType = 'trainer') {
+        at AuthPage.navigateToSignup (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:20:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:313:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-Mobile-Chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-Mobile-Chrome\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-Mobile-Chrome\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-Mobile-Chrome\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-Mobile-Chrome\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-Mobile-Chrome\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Error Scenarios › Login with invalid credentials shows error" classname="complete-flow.spec.js" time="30.915">
+<failure message="complete-flow.spec.js:360:7 Login with invalid credentials shows error" type="FAILURE">
+<![CDATA[  [Mobile Chrome] › complete-flow.spec.js:360:7 › Error Scenarios › Login with invalid credentials shows error 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/login"]')
+
+
+       at pages.js:16
+
+      14 |
+      15 |   async navigateToLogin() {
+    > 16 |     await this.page.click('a[href="/login"]');
+         |                     ^
+      17 |   }
+      18 |
+      19 |   async navigateToSignup() {
+        at AuthPage.navigateToLogin (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:16:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:362:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-Mobile-Chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-Mobile-Chrome\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-Mobile-Chrome\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-Mobile-Chrome\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-Mobile-Chrome\video.webm]]
+
+[[ATTACHMENT|complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-Mobile-Chrome\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Error Scenarios › Signup with existing email shows error" classname="complete-flow.spec.js" time="30.785">
+<failure message="complete-flow.spec.js:370:7 Signup with existing email shows error" type="FAILURE">
+<![CDATA[  [Mobile Chrome] › complete-flow.spec.js:370:7 › Error Scenarios › Signup with existing email shows error 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/signup"]')
+
+
+       at pages.js:20
+
+      18 |
+      19 |   async navigateToSignup() {
+    > 20 |     await this.page.click('a[href="/signup"]');
+         |                     ^
+      21 |   }
+      22 |
+      23 |   async signup(email, password, userType = 'trainer') {
+        at AuthPage.navigateToSignup (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:20:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:372:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Error-Scenar-6a043--existing-email-shows-error-Mobile-Chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Error-Scenar-6a043--existing-email-shows-error-Mobile-Chrome\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Error-Scenar-6a043--existing-email-shows-error-Mobile-Chrome\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Error-Scenar-6a043--existing-email-shows-error-Mobile-Chrome\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Error-Scenar-6a043--existing-email-shows-error-Mobile-Chrome\video.webm]]
+
+[[ATTACHMENT|complete-flow-Error-Scenar-6a043--existing-email-shows-error-Mobile-Chrome\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="complete-flow.spec.js" timestamp="2026-01-29T13:54:54.242Z" hostname="Mobile Safari" tests="14" failures="14" skipped="0" time="429.578" errors="0">
+<testcase name="Complete Trainer-Client E2E Flow › 1. Trainer Signup and Profile Setup" classname="complete-flow.spec.js" time="30.768">
+<failure message="complete-flow.spec.js:38:7 1. Trainer Signup and Profile Setup" type="FAILURE">
+<![CDATA[  [Mobile Safari] › complete-flow.spec.js:38:7 › Complete Trainer-Client E2E Flow › 1. Trainer Signup and Profile Setup 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/signup"]')
+
+
+       at pages.js:20
+
+      18 |
+      19 |   async navigateToSignup() {
+    > 20 |     await this.page.click('a[href="/signup"]');
+         |                     ^
+      21 |   }
+      22 |
+      23 |   async signup(email, password, userType = 'trainer') {
+        at AuthPage.navigateToSignup (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:20:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:41:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-Mobile-Safari\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-Mobile-Safari\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-Mobile-Safari\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-Mobile-Safari\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-Mobile-Safari\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-5540c-er-Signup-and-Profile-Setup-Mobile-Safari\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 2. Trainer Creates and Publishes Program" classname="complete-flow.spec.js" time="30.723">
+<failure message="complete-flow.spec.js:65:7 2. Trainer Creates and Publishes Program" type="FAILURE">
+<![CDATA[  [Mobile Safari] › complete-flow.spec.js:65:7 › Complete Trainer-Client E2E Flow › 2. Trainer Creates and Publishes Program 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:68:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-Mobile-Safari\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-Mobile-Safari\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-Mobile-Safari\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-Mobile-Safari\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-Mobile-Safari\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-65549-eates-and-Publishes-Program-Mobile-Safari\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 3. Client Signup and Selects Trainer" classname="complete-flow.spec.js" time="30.769">
+<failure message="complete-flow.spec.js:111:7 3. Client Signup and Selects Trainer" type="FAILURE">
+<![CDATA[  [Mobile Safari] › complete-flow.spec.js:111:7 › Complete Trainer-Client E2E Flow › 3. Client Signup and Selects Trainer 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/signup"]')
+
+
+       at pages.js:20
+
+      18 |
+      19 |   async navigateToSignup() {
+    > 20 |     await this.page.click('a[href="/signup"]');
+         |                     ^
+      21 |   }
+      22 |
+      23 |   async signup(email, password, userType = 'trainer') {
+        at AuthPage.navigateToSignup (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:20:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:114:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-Mobile-Safari\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-Mobile-Safari\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-Mobile-Safari\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-Mobile-Safari\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-Mobile-Safari\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-e7343--Signup-and-Selects-Trainer-Mobile-Safari\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 4. Client Books a Session" classname="complete-flow.spec.js" time="30.701">
+<failure message="complete-flow.spec.js:139:7 4. Client Books a Session" type="FAILURE">
+<![CDATA[  [Mobile Safari] › complete-flow.spec.js:139:7 › Complete Trainer-Client E2E Flow › 4. Client Books a Session 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:142:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-Mobile-Safari\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-Mobile-Safari\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-Mobile-Safari\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-Mobile-Safari\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-Mobile-Safari\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-b456b-ow-4-Client-Books-a-Session-Mobile-Safari\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 5. Trainer Confirms Session" classname="complete-flow.spec.js" time="30.634">
+<failure message="complete-flow.spec.js:162:7 5. Trainer Confirms Session" type="FAILURE">
+<![CDATA[  [Mobile Safari] › complete-flow.spec.js:162:7 › Complete Trainer-Client E2E Flow › 5. Trainer Confirms Session 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:165:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-Mobile-Safari\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-Mobile-Safari\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-Mobile-Safari\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-Mobile-Safari\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-Mobile-Safari\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-539cd--5-Trainer-Confirms-Session-Mobile-Safari\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 6. Live Session Tracking" classname="complete-flow.spec.js" time="30.635">
+<failure message="complete-flow.spec.js:177:7 6. Live Session Tracking" type="FAILURE">
+<![CDATA[  [Mobile Safari] › complete-flow.spec.js:177:7 › Complete Trainer-Client E2E Flow › 6. Live Session Tracking 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:180:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-Mobile-Safari\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-Mobile-Safari\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-Mobile-Safari\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-Mobile-Safari\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-Mobile-Safari\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-0461c-low-6-Live-Session-Tracking-Mobile-Safari\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 7. Client Views Analytics and Progress" classname="complete-flow.spec.js" time="30.626">
+<failure message="complete-flow.spec.js:218:7 7. Client Views Analytics and Progress" type="FAILURE">
+<![CDATA[  [Mobile Safari] › complete-flow.spec.js:218:7 › Complete Trainer-Client E2E Flow › 7. Client Views Analytics and Progress 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:221:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-Mobile-Safari\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-Mobile-Safari\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-Mobile-Safari\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-Mobile-Safari\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-Mobile-Safari\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-1e6cc-iews-Analytics-and-Progress-Mobile-Safari\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 8. Client Receives Session Feedback Notification" classname="complete-flow.spec.js" time="30.59">
+<failure message="complete-flow.spec.js:237:7 8. Client Receives Session Feedback Notification" type="FAILURE">
+<![CDATA[  [Mobile Safari] › complete-flow.spec.js:237:7 › Complete Trainer-Client E2E Flow › 8. Client Receives Session Feedback Notification 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:240:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-Mobile-Safari\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-Mobile-Safari\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-Mobile-Safari\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-Mobile-Safari\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-Mobile-Safari\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-d7f8e-ssion-Feedback-Notification-Mobile-Safari\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 9. Client Upgrades to Premium (Payment Flow)" classname="complete-flow.spec.js" time="30.683">
+<failure message="complete-flow.spec.js:250:7 9. Client Upgrades to Premium (Payment Flow)" type="FAILURE">
+<![CDATA[  [Mobile Safari] › complete-flow.spec.js:250:7 › Complete Trainer-Client E2E Flow › 9. Client Upgrades to Premium (Payment Flow) 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:253:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--Mobile-Safari\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--Mobile-Safari\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--Mobile-Safari\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--Mobile-Safari\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--Mobile-Safari\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-5bee2-es-to-Premium-Payment-Flow--Mobile-Safari\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 10. Trainer Generates Performance Report" classname="complete-flow.spec.js" time="30.706">
+<failure message="complete-flow.spec.js:276:7 10. Trainer Generates Performance Report" type="FAILURE">
+<![CDATA[  [Mobile Safari] › complete-flow.spec.js:276:7 › Complete Trainer-Client E2E Flow › 10. Trainer Generates Performance Report 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:279:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-Mobile-Safari\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-Mobile-Safari\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-Mobile-Safari\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-Mobile-Safari\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-Mobile-Safari\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-3c12b-enerates-Performance-Report-Mobile-Safari\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 11. User Setup 2FA for Security" classname="complete-flow.spec.js" time="30.718">
+<failure message="complete-flow.spec.js:293:7 11. User Setup 2FA for Security" type="FAILURE">
+<![CDATA[  [Mobile Safari] › complete-flow.spec.js:293:7 › Complete Trainer-Client E2E Flow › 11. User Setup 2FA for Security 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.fill: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="email"]')
+
+
+       at pages.js:39
+
+      37 |
+      38 |   async login(email, password) {
+    > 39 |     await this.page.fill('input[name="email"]', email);
+         |                     ^
+      40 |     await this.page.fill('input[name="password"]', password);
+      41 |     await this.page.click('button[type="submit"]');
+      42 |     await this.page.waitForNavigation();
+        at AuthPage.login (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:39:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:296:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-Mobile-Safari\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-Mobile-Safari\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-Mobile-Safari\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-Mobile-Safari\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-Mobile-Safari\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-320cf-User-Setup-2FA-for-Security-Mobile-Safari\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Complete Trainer-Client E2E Flow › 12. Complete End-to-End: From Signup to Report" classname="complete-flow.spec.js" time="30.693">
+<failure message="complete-flow.spec.js:308:7 12. Complete End-to-End: From Signup to Report" type="FAILURE">
+<![CDATA[  [Mobile Safari] › complete-flow.spec.js:308:7 › Complete Trainer-Client E2E Flow › 12. Complete End-to-End: From Signup to Report 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/signup"]')
+
+
+       at pages.js:20
+
+      18 |
+      19 |   async navigateToSignup() {
+    > 20 |     await this.page.click('a[href="/signup"]');
+         |                     ^
+      21 |   }
+      22 |
+      23 |   async signup(email, password, userType = 'trainer') {
+        at AuthPage.navigateToSignup (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:20:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:313:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-Mobile-Safari\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-Mobile-Safari\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-Mobile-Safari\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-Mobile-Safari\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-Mobile-Safari\video.webm]]
+
+[[ATTACHMENT|complete-flow-Complete-Tra-d348c-o-End-From-Signup-to-Report-Mobile-Safari\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Error Scenarios › Login with invalid credentials shows error" classname="complete-flow.spec.js" time="30.696">
+<failure message="complete-flow.spec.js:360:7 Login with invalid credentials shows error" type="FAILURE">
+<![CDATA[  [Mobile Safari] › complete-flow.spec.js:360:7 › Error Scenarios › Login with invalid credentials shows error 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/login"]')
+
+
+       at pages.js:16
+
+      14 |
+      15 |   async navigateToLogin() {
+    > 16 |     await this.page.click('a[href="/login"]');
+         |                     ^
+      17 |   }
+      18 |
+      19 |   async navigateToSignup() {
+        at AuthPage.navigateToLogin (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:16:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:362:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-Mobile-Safari\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-Mobile-Safari\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-Mobile-Safari\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-Mobile-Safari\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-Mobile-Safari\video.webm]]
+
+[[ATTACHMENT|complete-flow-Error-Scenar-bbac4-lid-credentials-shows-error-Mobile-Safari\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Error Scenarios › Signup with existing email shows error" classname="complete-flow.spec.js" time="30.636">
+<failure message="complete-flow.spec.js:370:7 Signup with existing email shows error" type="FAILURE">
+<![CDATA[  [Mobile Safari] › complete-flow.spec.js:370:7 › Error Scenarios › Signup with existing email shows error 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/signup"]')
+
+
+       at pages.js:20
+
+      18 |
+      19 |   async navigateToSignup() {
+    > 20 |     await this.page.click('a[href="/signup"]');
+         |                     ^
+      21 |   }
+      22 |
+      23 |   async signup(email, password, userType = 'trainer') {
+        at AuthPage.navigateToSignup (C:\Users\atif2\Projects\personal_trainer\tests\e2e\pages.js:20:21)
+        at C:\Users\atif2\Projects\personal_trainer\tests\e2e\complete-flow.spec.js:372:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Error-Scenar-6a043--existing-email-shows-error-Mobile-Safari\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\complete-flow-Error-Scenar-6a043--existing-email-shows-error-Mobile-Safari\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\complete-flow-Error-Scenar-6a043--existing-email-shows-error-Mobile-Safari\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|complete-flow-Error-Scenar-6a043--existing-email-shows-error-Mobile-Safari\test-failed-1.png]]
+
+[[ATTACHMENT|complete-flow-Error-Scenar-6a043--existing-email-shows-error-Mobile-Safari\video.webm]]
+
+[[ATTACHMENT|complete-flow-Error-Scenar-6a043--existing-email-shows-error-Mobile-Safari\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

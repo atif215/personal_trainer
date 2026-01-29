@@ -1,0 +1,11 @@
+node_modules
+dist
+coverage
+.env
+.env.local
+.gradle
+.m2
+*.iml
+*.ipa
+*.apk
+build/

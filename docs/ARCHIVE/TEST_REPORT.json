@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-01-29T11:30:48.768Z",
+  "summary": {},
+  "backend": {
+    "files": {
+      "total": 6,
+      "found": 6
+    },
+    "routes": {
+      "total": 15,
+      "found": 15
+    },
+    "services": {
+      "total": 4,
+      "found": 4
+    },
+    "tests": {
+      "total": 6,
+      "found": 6
+    },
+    "testCount": 15
+  },
+  "frontend": {
+    "files": {
+      "total": 5,
+      "found": 2
+    },
+    "components": {
+      "total": 5,
+      "found": 0
+    },
+    "charts": {
+      "total": 4,
+      "found": 0
+    }
+  },
+  "database": {
+    "schemaStatus": "found"
+  },
+  "ui": {},
+  "issues": []
+}
