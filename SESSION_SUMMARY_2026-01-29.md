@@ -160,7 +160,7 @@ const handleLogin = async (e) => {
 
 ## File Locations for Reference
 
-### Key Frontend Files:
+## Key Frontend Files:
 - `C:\Users\atif2\Projects\personal_trainer\frontend\web\src\App.jsx` - Main app with routing
 - `C:\Users\atif2\Projects\personal_trainer\frontend\web\src\pages\LoginPage.tsx` - Login component
 - `C:\Users\atif2\Projects\personal_trainer\frontend\web\src\contexts\AuthContext.jsx` - Auth state
