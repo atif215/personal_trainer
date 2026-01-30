@@ -13,13 +13,10 @@ import { ProtectedRoute } from './components/auth/ProtectedRoute';
 import { Navbar } from './components/common/Navbar';
 import { Sidebar } from './components/common/Sidebar';
 import { useAuth } from './hooks/useAuth';
-
-console.log('🚀 App.jsx loaded');
-
 // Pages - Auth
 import { LoginPage } from './pages/LoginPage';
+import { LandingPage } from './pages/LandingPage';
 import { NotFoundPage } from './pages/NotFoundPage';
-
 // Pages - Client
 import { ClientDashboard } from './pages/client/Dashboard';
 import { SessionsPage } from './pages/client/Sessions';
@@ -28,7 +25,6 @@ import { ProgressPage } from './pages/client/Progress';
 import { ProfilePage } from './pages/client/Profile';
 import { PaymentsPage } from './pages/client/Payments';
 import { GamificationPage } from './pages/client/Gamification';
-
 // Pages - Trainer
 import { TrainerDashboard } from './pages/trainer/Dashboard';
 import { ClientsPage } from './pages/trainer/Clients';
@@ -36,7 +32,7 @@ import { TrainerSessionsPage } from './pages/trainer/Sessions';
 import { AnalyticsPage } from './pages/trainer/Analytics';
 import { TrainerSettingsPage } from './pages/trainer/Settings';
 
-import logger from './utils/logger';
+console.log('🚀 App.jsx loaded');
 
 // Main layout wrapper
 function AuthenticatedLayout({ children }) {
@@ -58,7 +54,7 @@ function PublicLayout({ children }) {
 
 // Router component (inside AuthProvider so it can use useAuth)
 function AppRoutes() {
-  const { isAuthenticated, isClient, isTrainer, loading } = useAuth();
+  const { isAuthenticated, isClient, loading } = useAuth();
 
   if (loading) {
     return (
@@ -98,6 +94,18 @@ function AppRoutes() {
   return (
     <Routes>
       {/* Public Routes */}
+      <Route
+        path="/"
+        element={
+          isAuthenticated ? (
+            <Navigate to={isClient ? '/client/dashboard' : '/trainer/dashboard'} replace />
+          ) : (
+            <PublicLayout>
+              <LandingPage />
+            </PublicLayout>
+          )
+        }
+      />
       <Route
         path="/login"
         element={
@@ -236,17 +244,6 @@ function AppRoutes() {
       />
 
       {/* Fallback Routes */}
-      <Route
-        path="/"
-        element={
-          isAuthenticated ? (
-            <Navigate to={isClient ? '/client/dashboard' : '/trainer/dashboard'} replace />
-          ) : (
-            <Navigate to="/login" replace />
-          )
-        }
-      />
-
       <Route path="*" element={<NotFoundPage />} />
     </Routes>
   );

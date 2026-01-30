@@ -4,23 +4,27 @@
  */
 
 import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, useSearchParams } from 'react-router-dom';
 import { useAuth } from '../hooks/useAuth';
-import { LoadingSpinner } from '../components/common/LoadingSpinner';
-import { ConnectionStatus } from '../components/common/ConnectionStatus';
 import logger from '../utils/logger';
 
 export function LoginPage() {
   const navigate = useNavigate();
   const { login, signup, loading, error } = useAuth();
-  const [isSignup, setIsSignup] = useState(false);
+  const [searchParams] = useSearchParams();
+  
+  // Get initial mode and role from URL params
+  const initialMode = searchParams.get('signup') === 'true' ? 'signup' : 'login';
+  const initialRole = searchParams.get('role') || 'client';
+  
+  const [isSignup, setIsSignup] = useState(initialMode === 'signup');
   const [formData, setFormData] = useState({
     email: '',
     password: '',
     confirmPassword: '',
     firstName: '',
     lastName: '',
-    role: 'client',
+    role: initialRole,
   });
 
   const handleChange = (e) => {
@@ -424,7 +428,6 @@ export function LoginPage() {
             textAlign: 'center',
           }}
         >
-          <ConnectionStatus />
         </div>
       </div>
     </div>
